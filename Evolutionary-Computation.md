@@ -9,19 +9,24 @@ number of possible solutions in attempt to find a feasible solution
 In these scenarios, evolutionary computation can offer a helping hand.
 
 ### Classical computation
-We can solve a typical problem like Traffic light system, using classical computation
-methods. The system needs to have a few inputs which can alert it to events such 
+* We can solve a typical problem like Traffic light system, using classical computation
+methods. 
+* The system needs to have a few inputs which can alert it to events such 
 as car or pedestrian waiting at junction and the system will manage those and 
 correctly change the lights in a way the junction could be used effectively with 
 out accidents
 
 ### Need for intelligent systems
-But often we will need more intelligent system to handle more complex inputs and
-outputs. i.e it might be no longer simple or may be even impossible for humans
+* But often we will need more intelligent system to handle more complex inputs and
+outputs.
+* i.e it might be no longer simple or may be even impossible for humans
 to program a set of instructions so the machine can correctly map the inputs
-to a viable output. In such cases, algorithms can be used to harness the computers
+to a viable output.
+* In such cases, algorithms can be used to harness the computers
 processing power to find a solution to the problem.
-eg: Fraud detection system to recognize fraudulent transactions
+
+    ``` eg: Fraud detection system to recognize fraudulent transactions```
+
 By looking at the subtle patterns in input that might be hard for a human to code for,
 we can apply evolutionary computation on the problem.
 
