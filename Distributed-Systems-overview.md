@@ -315,7 +315,7 @@ follower or leader.
 These are called Znode. 
 
 * They exist in hierarchical structure ( a byte array- max 10K)
-*They are timestamped.
+* They are timestamped.
 * They have ACL (who is able to read or write to a znode.)
 * We need to authenticate since we have ACLS with zookeeper.
 * Nodes are versioned. they need not have children but they may too.
