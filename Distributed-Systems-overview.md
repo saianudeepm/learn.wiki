@@ -308,23 +308,25 @@ follower or leader.
 * but there is eventual consistency. no gurantee to see as soon as write happened.
 
 #### Data Model
-it looks jsut like a file system
-we have a root/ and we can have different nodes under it
-/Denver/lock15
-/Sebastapol/lock21/status
-these are called Znode. They exist in hierarchical structure ( a byte array- max 10K)
-They are timestamped.
-They have ACL (who is able to read or write to a znode.)
-We need to authenticate since we have ACLS with zookeeper.
-Nodes are versioned. they need not have children but they may too.
-persistent or session -ephemeral nodes are possible ( not allowed to have childrenas they die after session)
+* it looks jsut like a file system
+* we have a root/ and we can have different nodes under it
+* /Denver/lock15
+* /Sebastapol/lock21/status
+These are called Znode. 
+
+* They exist in hierarchical structure ( a byte array- max 10K)
+*They are timestamped.
+* They have ACL (who is able to read or write to a znode.)
+* We need to authenticate since we have ACLS with zookeeper.
+* Nodes are versioned. they need not have children but they may too.
+* Persistent or session -ephemeral nodes are possible ( not allowed to have childrenas they die after session)
 Counting Znodes.
 
-Sessions are simply connections between the client and node in the ensemble
-Ephemeral nodes live and die after a session
-one time trigger on a znode value or children
-Happens asynch
-guaranteed to be seen by the client before data change is seen by the client.
+* Sessions are simply connections between the client and node in the ensemble
+* Ephemeral nodes live and die after a session
+* one time trigger on a znode value or children
+* Happens asynch
+* guaranteed to be seen by the client before data change is seen by the client.
   
 
 
