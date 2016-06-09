@@ -80,7 +80,7 @@ actions: eg: count, collect, reduce
 * Basically fast answers on massive data.( trending analysis, url reach analysis etc)
 
 #### Programming model: 
-*Stream - a sequence of tuples
+* Stream - a sequence of tuples
 * tuple - can be a row, record, collection of stuff.
 * Spout - a source of streams (this is where the data originates )
 * Bolt - that accepts a function on an input stream, produces one or more output streams (transforms)
