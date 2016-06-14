@@ -1,7 +1,9 @@
 ## Map Reduce - computational pattern
 In map reduce all of the computation is performed in two functions 
+
 1. Map
 2. Reduce
+
 We are going to try to keep the data where it is and try to move the compute
 to where the data is
 
